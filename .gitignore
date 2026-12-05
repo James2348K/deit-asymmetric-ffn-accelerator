@@ -1,0 +1,32 @@
+# D:\deit-asymmetric-ffn-accelerator\.gitignore
+# 模擬器產生的執行檔與波形
+sim/
+obj_dir/
+*.vvp
+*.vcd
+
+# 隨手測試的草稿檔
+test.sv
+tb_test.sv
+scratch/
+
+all_rtl_bundle.txt
+
+tempCodeRunnerFile.*
+
+__pycache__/
+*.pyc
+
+
+
+# PyTorch 模型權重檔（避免大檔案撐爆 Git 歷史）
+*.pth
+model/
+
+
+# 衍生的大型驗證測資 (.hex)
+golden_data/relu_finetuned_*/
+
+
+.vscode/
+

@@ -1,0 +1,7 @@
+config,ffn2_num_pe,fetch_cycles,qualified_neurons,skip_ratio_pct,total_cycles,status
+Baseline (64:64),64,6,1021,33.53,2102798,PASS
+Plan B (64:32),32,12,1021,33.53,2112026,PASS
+Plan C (64:16),16,24,1021,33.53,2130482,PASS
+Plan D (64:8),8,48,1021,33.53,2167394,PASS
+Plan E (64:4),4,96,1021,33.53,2241218,PASS
+Plan F (64:2),2,192,1021,33.53,2388866,PASS
