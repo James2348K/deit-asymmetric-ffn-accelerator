@@ -12,6 +12,7 @@
 - `tb/`：各子模組與頂層 Bit-Exact 驗證之 SystemVerilog Testbenches。
 - `golden_data/`：由微調後 DeiT-Small 模型匯出之 INT8 量化特徵、權重與黃金比對測資（`.hex` / `.txt`）。
 - `scripts/`：模型特徵與權重匯出、黃金測資生成、DSE 設計空間探索與 Vivado PPA 自動化腳本。
+- `scripts/01_deit_relu_finetune_export.ipynb`：Google Colab 執行環境之模型微調腳本，負責將 DeiT-Small 逐層由 GELU 替換為 ReLU 並於 CIFAR-100 微調至 85.53% Top-1 準確率，以及導出 INT8 二補數 HEX 黃金向量工具。
 - `proposal/`：Design Space Exploration（DSE）基準數據、Pareto 曲線圖與 Vivado 合成報告（Timing / Utilization / Power）。
 - `tools/`：RTL 檔案整理輔助腳本。
 - `ARCHITECTURE.md`：完整模組階層、資料流管線與硬體微架構規格說明。
